@@ -1,0 +1,80 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+/* HEADER */
+header{
+    background:linear-gradient(to right,#4a148c,#6a1b9a,#8e24aa);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:50px;
+}
+/* Navigation  */
+nav{
+    background:#111;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+/* contenu */
+.contenu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:40px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h2{
+    padding:15px;
+    color:#4a148c;
+}
+
+.card p{
+    padding:0 15px 20px;
+    color:#333;
+}
+/* footer */
+footer{
+    background: linear-gradient(to right,#4a148c,#6a1b9a,#8e24aa);
+    color: rgb(234, 234, 234);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
